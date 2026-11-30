@@ -30,9 +30,9 @@ const Download = () => {
             <div className="pl-[24px] space-y-[8px]">
               <div className="flex flex-row items-center space-x-[12px]">  
                 <ms-store-badge
-                      productid="xpdc98f0ts7gcs"
+                      productid="9pdpssg73vqj"
                       productname="gruepr"
-                      window-mode="popup"
+                      window-mode="full"
                       theme="dark"
                       size="medium"
                       language="en-us"
